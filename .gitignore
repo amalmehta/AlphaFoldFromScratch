@@ -1,0 +1,20 @@
+# Virtualenv and caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Downloaded and generated data, checkpoints and logs: everything here is rebuilt by the scripts
+data/
+runs/
+*.log
+*.tgz
+*.pt
+*.pdb
+
+# Working notes and the paper, kept out of the public repo
+paper/
+alphafold.md
+CLAUDE.md
+Guides.md
+Shortcuts.md
